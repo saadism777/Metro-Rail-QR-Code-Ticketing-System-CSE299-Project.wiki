@@ -1,0 +1,1 @@
+![](https://github.com/saadism777/Metro-Rail-Management-System/blob/main/static/images/Database%20Schema.jpg)
